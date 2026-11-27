@@ -2,27 +2,29 @@
 
 [English](README.md) | [日本語](README.ja.md)
 
-**AI · Cloud & Infrastructure · Security**
+**Secure LLM infra / DevSecOps / Cloud / Security**  
+手を動かして作る、AIエージェントとクラウド基盤。
 
-Cloud architect / IT engineer in Japan. I build hands-on experiments, test real-world architectures and AI-assisted workflows, and document what I learn.
+## Things I built hands-on
 
-## Selected projects
+- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
+  I built and run a personal lab on an Intel NUC (Ubuntu, Docker Compose) for automation and observability — n8n, Prometheus, Grafana, and Uptime Kuma — plus an offline KVM analysis guest with no virtual NIC. A Mac mini hosts OpenClaw and coding-CLI experiments. Admin UIs stay on loopback and are reached through SSH tunnels.
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)**  
-  Experimental controls for evidence-backed review and human approval of AI-assisted code changes.
-- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
-  Hands-on infrastructure, automation, observability, and security experiments.
-- **[CTF-VDP](https://github.com/moruku36/ctf-vdp)**  
-  Public CTF writeups, security lab notes, and sanitized vulnerability disclosure program records.
+  I designed and wrote a Python 3.11+ governance layer for work from a person or a coding agent: task contracts, evidence checks, an approved offline Linux container path, and a human decision before anything reaches `main`. No automatic merge or deploy.
 
-## Research & writing
+- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
+  I designed a Terraform lifecycle on disposable AWS, Azure, and GCP environments: an L7 load balancer and two private VMs (no public SSH), keyless OIDC, remote state, GitHub Actions, monitoring, chaos tests, and clean destroy. I set the design and safety boundaries; Codex did most of the concrete implementation within them.
 
-**[Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)** — Reading notes and reports on AI, cloud, security, and software engineering.
+## Certifications
 
-[Zenn](https://zenn.dev/kentaro36) · [DEV Community](https://dev.to/moruku36) · [note](https://note.com/moruku1887) · [YouTube](https://www.youtube.com/@morikentaro3753)
+- AWS Certified Solutions Architect – Professional
+- Google Cloud Associate Cloud Engineer
+- 情報処理安全確保支援士 (Registered Information Security Specialist)
+- 応用情報技術者 (Applied Information Technology Engineer)
 
-## Building with AI
+## Writing & links
 
-I do much of this work with Muse, my AI agent (Fuwatchi).
-
-Want to try it? [Join Muse](https://muse.ai/join) with my invite code: **EOA1TR**.
+- Book: [AIエージェントを安全に動かす設計入門](https://zenn.dev/kentaro36/books/ai-agent-safety-design)
+- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
+- [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753)

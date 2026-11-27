@@ -2,27 +2,29 @@
 
 [English](README.md) | [日本語](README.ja.md)
 
-**AI · クラウド／インフラ · セキュリティ**
+**Secure LLM infra / DevSecOps / Cloud / Security**  
+手を動かして作る、AIエージェントとクラウド基盤。
 
-クラウド／ITエンジニアとして、実践的な検証と制作に取り組んでいます。実環境を意識したアーキテクチャとAI活用ワークフローを、実装・テストを通じて確かめ、その過程を記録しています。
+## 手を動かして作ったもの
 
-## 主なプロジェクト
+- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
+  自宅の Intel NUC（Ubuntu、Docker Compose）上に、自動化と可観測性のための個人ラボ（n8n、Prometheus、Grafana、Uptime Kuma）と、仮想NICのないオフラインの KVM 分析ゲストを構築し、運用しています。Mac mini では OpenClaw とコーディング用 CLI の実験をしています。管理 UI はループバックのみで、SSH トンネル経由でアクセスします。
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)**  
-  AIによるコード変更を、検証の証跡と人の承認につなぐ実験的な制御基盤。
-- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
-  インフラ・自動化・監視・セキュリティを実践するホームラボ。
-- **[CTF-VDP](https://github.com/moruku36/ctf-vdp)**  
-  CTFの解説、セキュリティ演習、機密情報を除いた脆弱性開示プログラムの活動記録。
+  人またはコーディングエージェントの成果物を受け入れるかどうかを判断するための、Python 3.11+ のガバナンス層を設計し、実装しました。タスク契約、証跡の検証、承認済みのオフライン Linux コンテナ経路、そして `main` に乗せる前の人の判断が中心です。自動マージや自動デプロイはありません。
 
-## 調査・レポート・発信
+- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
+  使い捨ての AWS / Azure / GCP 環境向けに、Terraform のライフサイクルを設計しました。対象は L7 ロードバランサーとプライベート VM 2 台（公開 SSH なし）、キーレス OIDC、リモートステート、GitHub Actions、監視、障害試験、そして完全削除です。全体設計と安全境界は私が定義し、具体的な実装の大部分は、その境界の中で Codex が担いました。
 
-**[Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)** — AI・クラウド・セキュリティ・ソフトウェア工学の読書ノートとレポート。
+## 資格
 
-[Zenn](https://zenn.dev/kentaro36) · [DEV Community](https://dev.to/moruku36) · [note](https://note.com/moruku1887) · [YouTube](https://www.youtube.com/@morikentaro3753)
+- AWS Certified Solutions Architect – Professional
+- Google Cloud Associate Cloud Engineer
+- 情報処理安全確保支援士 (Registered Information Security Specialist)
+- 応用情報技術者 (Applied Information Technology Engineer)
 
-## AIエージェントとの開発
+## 発信・リンク
 
-開発の相棒として、AIエージェントの Muse（フワッチ）を使っています。
-
-試してみたい方は [Museの参加ページ](https://muse.ai/join)へ。招待コード: **EOA1TR**
+- 本: [AIエージェントを安全に動かす設計入門](https://zenn.dev/kentaro36/books/ai-agent-safety-design)
+- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
+- [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753)
