@@ -3,7 +3,6 @@
 [English](README.md) | [日本語](README.ja.md)
 
 **Secure LLM infra / DevSecOps / Cloud / Security**  
-手を動かして作る、AIエージェントとクラウド基盤。
 
 ## Things I built hands-on
 
