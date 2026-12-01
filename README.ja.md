@@ -16,6 +16,11 @@
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
   使い捨ての AWS / Azure / GCP 環境向けに、Terraform のライフサイクルを設計しました。対象は L7 ロードバランサーとプライベート VM 2 台（公開 SSH なし）、キーレス OIDC、リモートステート、GitHub Actions、監視、障害試験、そして完全削除です。全体設計と安全境界は私が定義し、具体的な実装の大部分は、その境界の中で Codex が担いました。
 
+## OSSへの主な貢献
+
+- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**（マージ済み）：`to_dataframe` がスキーマ付きの行を自動でバッチ化する場合と、pandas のプロキシを明示する際にバッチ化済みの入力が必要な場合の違いを、ドキュメントで明確にしました。
+- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**（マージ済み）：正規表現の共通接頭辞をくくり出しても、選択肢のグループ化とキャプチャ番号が保たれるよう修正し、回帰テストを追加しました。
+
 ## 資格
 
 - AWS Certified Solutions Architect – Professional
