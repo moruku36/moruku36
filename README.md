@@ -2,23 +2,23 @@
 
 [English](README.md) | [日本語](README.ja.md)
 
-**Secure LLM infra / DevSecOps / Cloud / Security**  
+**Secure LLM infra / DevSecOps / Cloud / Security**
 
 ## Things I built hands-on
 
 - **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
-  I built and run a personal lab on an Intel NUC (Ubuntu, Docker Compose) for automation and observability — n8n, Prometheus, Grafana, and Uptime Kuma — plus an offline KVM analysis guest with no virtual NIC. A Mac mini hosts OpenClaw and coding-CLI experiments. Admin UIs stay on loopback and are reached through SSH tunnels.
+  Intel NUC lab (n8n, Prometheus, Grafana, Uptime Kuma, offline KVM guest) and Mac mini (OpenClaw, coding CLIs), with loopback-only UIs over SSH tunnels.
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)**  
-  I designed and wrote a Python 3.11+ governance layer for work from a person or a coding agent: task contracts, evidence checks, an approved offline Linux container path, and a human decision before anything reaches `main`. No automatic merge or deploy.
+  Python 3.11+ governance layer for human/agent work: task contracts, evidence checks, offline Linux containers, and human approval before `main` (no auto-merge).
 
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
-  I designed a Terraform lifecycle on disposable AWS, Azure, and GCP environments: an L7 load balancer and two private VMs (no public SSH), keyless OIDC, remote state, GitHub Actions, monitoring, chaos tests, and clean destroy. I set the design and safety boundaries; Codex did most of the concrete implementation within them.
+  Disposable AWS/Azure/GCP Terraform lifecycle (L7 LB, private VMs, OIDC, chaos tests, clean destroy). I set the design and safety boundaries; Codex handled most implementation.
 
 ## Selected OSS Contributions
 
-- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified when `to_dataframe` batches schema-aware rows automatically and when an explicit pandas proxy requires pre-batched input.
-- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Fixed regex simplification so factoring out a common prefix preserves alternation grouping and capture numbering; added regression tests.
+- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified `to_dataframe` auto-batching vs. pre-batched input for explicit pandas proxies.
+- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Preserved alternation grouping and capture numbering during common-prefix factoring, with regression tests.
 
 ## Certifications
 

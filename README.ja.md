@@ -8,18 +8,18 @@
 ## 手を動かして作ったもの
 
 - **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
-  自宅の Intel NUC（Ubuntu、Docker Compose）上に、自動化と可観測性のための個人ラボ（n8n、Prometheus、Grafana、Uptime Kuma）と、仮想NICのないオフラインの KVM 分析ゲストを構築し、運用しています。Mac mini では OpenClaw とコーディング用 CLI の実験をしています。管理 UI はループバックのみで、SSH トンネル経由でアクセスします。
+  Intel NUC（n8n・Prometheus・Grafana・Uptime Kuma、オフライン KVM）と Mac mini（OpenClaw・コーディング CLI）で運用する個人ラボ。管理 UI は SSH トンネル経由のみ。
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)**  
-  人またはコーディングエージェントの成果物を受け入れるかどうかを判断するための、Python 3.11+ のガバナンス層を設計し、実装しました。タスク契約、証跡の検証、承認済みのオフライン Linux コンテナ経路、そして `main` に乗せる前の人の判断が中心です。自動マージや自動デプロイはありません。
+  人やコーディングエージェントの成果物を検証する Python 3.11+ のガバナンス層。タスク契約・証跡検証・オフライン Linux コンテナ経路を備え、`main` 反映は人の承認必須（自動マージなし）。
 
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
-  使い捨ての AWS / Azure / GCP 環境向けに、Terraform のライフサイクルを設計しました。対象は L7 ロードバランサーとプライベート VM 2 台（公開 SSH なし）、キーレス OIDC、リモートステート、GitHub Actions、監視、障害試験、そして完全削除です。全体設計と安全境界は私が定義し、具体的な実装の大部分は、その境界の中で Codex が担いました。
+  使い捨て AWS / Azure / GCP 環境の Terraform ライフサイクル（L7 LB・プライベート VM・OIDC・障害試験・完全削除）。設計と安全境界を定義し、実装の大部分は Codex が担当。
 
 ## OSSへの主な貢献
 
-- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**（マージ済み）：`to_dataframe` がスキーマ付きの行を自動でバッチ化する場合と、pandas のプロキシを明示する際にバッチ化済みの入力が必要な場合の違いを、ドキュメントで明確にしました。
-- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**（マージ済み）：正規表現の共通接頭辞をくくり出しても、選択肢のグループ化とキャプチャ番号が保たれるよう修正し、回帰テストを追加しました。
+- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**（マージ済み）：`to_dataframe` の自動バッチ化と、pandas プロキシ明示時の事前バッチ化要件をドキュメントで明確化。
+- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**（マージ済み）：共通接頭辞のくくり出し時に選択肢のグループ化とキャプチャ番号を保つよう修正し、回帰テストを追加。
 
 ## 資格
 
