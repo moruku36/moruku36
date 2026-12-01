@@ -15,6 +15,11 @@
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
   I designed a Terraform lifecycle on disposable AWS, Azure, and GCP environments: an L7 load balancer and two private VMs (no public SSH), keyless OIDC, remote state, GitHub Actions, monitoring, chaos tests, and clean destroy. I set the design and safety boundaries; Codex did most of the concrete implementation within them.
 
+## Selected OSS Contributions
+
+- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified when `to_dataframe` batches schema-aware rows automatically and when an explicit pandas proxy requires pre-batched input.
+- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Fixed regex simplification so factoring out a common prefix preserves alternation grouping and capture numbering; added regression tests.
+
 ## Certifications
 
 - AWS Certified Solutions Architect – Professional
