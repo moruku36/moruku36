@@ -16,10 +16,11 @@
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
   使い捨て AWS / Azure / GCP 環境の Terraform ライフサイクル（L7 LB・プライベート VM・OIDC・障害試験・完全削除）。設計と安全境界を定義し、実装の大部分は Codex が担当。
 
-## OSSへの主な貢献
+## OSSへの主な貢献とKaggle実績
 
 - **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**（マージ済み）：`to_dataframe` の自動バッチ化と、pandas プロキシ明示時の事前バッチ化要件をドキュメントで明確化。
 - **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**（マージ済み）：共通接頭辞のくくり出し時に選択肢のグループ化とキャプチャ番号を保つよう修正し、回帰テストを追加。
+- **[Google DeepMind · Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)**（Kaggle）：チームで**非公開リーダーボード暫定181位**（2026年12月3日確認）。
 
 ## 資格
 
@@ -31,5 +32,4 @@
 ## 発信・リンク
 
 - 本: [AIエージェントを安全に動かす設計入門](https://zenn.dev/kentaro36/books/ai-agent-safety-design)
-- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
-- [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753)
+- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
