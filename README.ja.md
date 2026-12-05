@@ -20,7 +20,7 @@
 
 - **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**（マージ済み）：`to_dataframe` の自動バッチ化と、pandas プロキシ明示時の事前バッチ化要件をドキュメントで明確化。
 - **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**（マージ済み）：共通接頭辞のくくり出し時に選択肢のグループ化とキャプチャ番号を保つよう修正し、回帰テストを追加。
-- **[Google DeepMind · Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)**（Kaggle）：チームで**非公開リーダーボード暫定181位**（2026年12月3日確認）。
+- **[Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)**（Kaggle）：チーム moruku36 で **最終176位・銀メダル**。
 
 ## 資格
 
