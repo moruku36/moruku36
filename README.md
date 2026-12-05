@@ -31,4 +31,4 @@
 ## Writing & links
 
 - Book: [AIエージェントを安全に動かす設計入門](https://zenn.dev/kentaro36/books/ai-agent-safety-design)
-- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
+- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753) · [Tech Research Notes](https://github.com/moruku36/tech-research-notes)
