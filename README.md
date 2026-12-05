@@ -15,10 +15,11 @@
 - **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
   Disposable AWS/Azure/GCP Terraform lifecycle (L7 LB, private VMs, OIDC, chaos tests, clean destroy). I set the design and safety boundaries; Codex handled most implementation.
 
-## Selected OSS Contributions
+## Selected OSS Contributions & Kaggle Results
 
 - **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified `to_dataframe` auto-batching vs. pre-batched input for explicit pandas proxies.
 - **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Preserved alternation grouping and capture numbering during common-prefix factoring, with regression tests.
+- **[Google DeepMind · Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/leaderboard)** (Kaggle) · Team ranked **181st on the provisional private leaderboard** (Dec 3, 2026).
 
 ## Certifications
 
@@ -30,5 +31,4 @@
 ## Writing & links
 
 - Book: [AIエージェントを安全に動かす設計入門](https://zenn.dev/kentaro36/books/ai-agent-safety-design)
-- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
-- [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753)
+- [Zenn](https://zenn.dev/kentaro36) · [note](https://note.com/moruku1887) · [DEV Community](https://dev.to/moruku36) · [X](https://x.com/moruku36) · [YouTube](https://www.youtube.com/@morikentaro3753) · [Independent Tech Research Notes](https://github.com/moruku36/independent-tech-research-notes)
