@@ -10,7 +10,9 @@
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)** · AI開発の証跡検証と人による承認を支える基盤。
 
-- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)** · AWS・Azure・GCPの検証環境を設計し、実装は主にCodexが担当。
+- **[Level 2：Terraform検証](https://github.com/moruku36/cloud-validation-level2-multicloud)** · マルチクラウドを自分で設計、実装は主にCodex。
+
+- **[Level 3：クラウド設計](https://github.com/moruku36/cloud-validation-level3-architect)** · AIのクラウド設計を採点・検証。
 
 ## OSS貢献・脆弱性報告（VDP）・Kaggle
 
