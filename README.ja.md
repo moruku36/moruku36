@@ -16,7 +16,7 @@
 
 - **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)**：pandasのバッチ処理を文書化（マージ済み）。
 - **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)**：選択肢のグループ化とキャプチャ番号を保持（マージ済み）。
-- **[Kaggle：Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)**：**銀メダル・176位**（チーム moruku36）。
+- **[Kaggle：Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)**：**銀メダル・175位**（チーム moruku36）。
 - **脆弱性報告（VDP）**：HackerOne経由でOSSの脆弱性1件を報告し、メンテナーの修正がマージ済み。
 
 ## 資格
