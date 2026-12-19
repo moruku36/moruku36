@@ -10,7 +10,9 @@
 
 - **[AI Governance Control](https://github.com/moruku36/ai-governance-control)** · Evidence checks and human approval for AI-assisted changes.
 
-- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)** · Disposable AWS, Azure, and GCP test environments; I designed them, Codex implemented most of them.
+- **[Level 2: Terraform Lab](https://github.com/moruku36/cloud-validation-level2-multicloud)** · Multi-cloud; my design, mostly Codex code.
+
+- **[Level 3: Cloud Architecture](https://github.com/moruku36/cloud-validation-level3-architect)** · AI cloud design benchmark.
 
 ## OSS Contributions, Vulnerability Disclosure (VDP) & Kaggle
 
