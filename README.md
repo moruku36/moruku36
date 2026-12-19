@@ -6,21 +6,19 @@
 
 ## Things I built hands-on
 
-- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)**  
-  Intel NUC lab (n8n, Prometheus, Grafana, Uptime Kuma, offline KVM guest) and Mac mini (OpenClaw, coding CLIs), with loopback-only UIs over SSH tunnels.
+- **[Home AI Engineering Lab](https://github.com/moruku36/home-ai-engineering-lab)** · Self-hosted AI lab on an Intel NUC and Mac mini.
 
-- **[AI Governance Control](https://github.com/moruku36/ai-governance-control)**  
-  Python 3.11+ governance layer for human/agent work: task contracts, evidence checks, offline Linux containers, and human approval before `main` (no auto-merge).
+- **[AI Governance Control](https://github.com/moruku36/ai-governance-control)** · Evidence checks and human approval for AI-assisted changes.
 
-- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)**  
-  Disposable AWS/Azure/GCP Terraform lifecycle (L7 LB, private VMs, OIDC, chaos tests, clean destroy). I set the design and safety boundaries; Codex handled most implementation.
+- **[Level 2 Multi-cloud Terraform Validation](https://github.com/moruku36/cloud-validation-level2-multicloud)** · Disposable AWS, Azure, and GCP test environments; I designed them, Codex implemented most of them.
 
-## Selected OSS Contributions & Kaggle Results
+## OSS Contributions, Vulnerability Disclosure (VDP) & Kaggle
 
-- **[MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901)** · Merged — Added `--json` completion for `mw recap` across four shells and [checked 80 cases against a Lean model](https://github.com/moruku36/lean-code-assurance-lab/blob/main/docs/memwhale-recap-completion.ja.md).
-- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified `to_dataframe` auto-batching vs. pre-batched input for explicit pandas proxies.
-- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Preserved alternation grouping and capture numbering during common-prefix factoring, with regression tests.
-- **[Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** (Kaggle) · **Silver Medal**, 176th place (team moruku36).
+- **[MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901)** · Merged: `--json` completion; [80 checks against Lean](https://github.com/moruku36/lean-code-assurance-lab/blob/main/docs/memwhale-recap-completion.ja.md).
+- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged: clarified pandas batching in `to_dataframe`.
+- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged: preserved grouping and capture numbering.
+- **[Kaggle: Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** · **Silver**, 176th (team moruku36).
+- **Coordinated vulnerability disclosure** · One OSS report resolved on HackerOne; maintainers merged the fix.
 
 ## Certifications
 
