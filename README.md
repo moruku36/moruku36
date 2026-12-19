@@ -17,6 +17,7 @@
 
 ## Selected OSS Contributions & Kaggle Results
 
+- **[MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901)** · Merged — Added `--json` completion for `mw recap` across four shells and [checked 80 cases against a Lean model](https://github.com/moruku36/lean-code-assurance-lab/blob/main/docs/memwhale-recap-completion.ja.md).
 - **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged — Clarified `to_dataframe` auto-batching vs. pre-batched input for explicit pandas proxies.
 - **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged — Preserved alternation grouping and capture numbering during common-prefix factoring, with regression tests.
 - **[Google – The Gemma 4 Developer Agent Competition](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** (Kaggle) · **Silver Medal**, 176th place (team moruku36).
