@@ -16,9 +16,7 @@
 
 ## OSS Contributions, Vulnerability Disclosure (VDP) & Kaggle
 
-- **[MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901)** · Merged: `--json` completion; [80 checks against Lean](https://github.com/moruku36/lean-code-assurance-lab/blob/main/docs/memwhale-recap-completion.ja.md).
-- **[Apache Beam #41691](https://github.com/apache/beam/pull/41691)** · Merged: clarified pandas batching in `to_dataframe`.
-- **[Exrex #82](https://github.com/asciimoo/exrex/pull/82)** · Merged: preserved grouping and capture numbering.
+- [MemWhale #942](https://github.com/wuisabel-gif/MemWhale/pull/942) · [MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901) · [Apache Beam #41691](https://github.com/apache/beam/pull/41691) · [Exrex #82](https://github.com/asciimoo/exrex/pull/82)
 - **[Kaggle: Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** · **Silver**, 175th (team moruku36).
 - **Coordinated vulnerability disclosure** · One OSS report resolved on HackerOne; maintainers merged the fix.
 
