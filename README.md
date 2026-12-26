@@ -16,7 +16,7 @@
 
 ## OSS Contributions, Vulnerability Disclosure (VDP) & Kaggle
 
-- [MemWhale](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) · [Apache Beam #41691](https://github.com/apache/beam/pull/41691) · [Exrex #82](https://github.com/asciimoo/exrex/pull/82)
+- [Team Mirai / marumie #2225](https://github.com/team-mirai/marumie/pull/2225) · [MemWhale](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) · [Apache Beam #41691](https://github.com/apache/beam/pull/41691) · [Exrex #82](https://github.com/asciimoo/exrex/pull/82)
 - **[Kaggle: Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** · **Silver**, 175th (team moruku36).
 - **Coordinated vulnerability disclosure** · One OSS report resolved on HackerOne; maintainers merged the fix.
 
