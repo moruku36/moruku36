@@ -16,13 +16,7 @@
 
 ## OSS Contributions, Vulnerability Disclosure (VDP) & Kaggle
 
-| Project | What it does | My contributions |
-| --- | --- | --- |
-| [Team Mirai / marumie](https://github.com/team-mirai/marumie) | A web app that visualizes political income and spending. | [Merged PRs](https://github.com/team-mirai/marumie/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
-| [MemWhale](https://github.com/wuisabel-gif/MemWhale) | A local memory tool that helps developers and AI agents find past errors and fixes. | [Merged PRs](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
-| [Apache Beam](https://github.com/apache/beam) | A unified programming model for batch and streaming data pipelines. | [Merged PRs](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
-| [Exrex](https://github.com/asciimoo/exrex) | A Python library and CLI that generate strings matching a regular expression. | [Merged PRs](https://github.com/asciimoo/exrex/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
-
+- **OSS** · [Team Mirai / marumie](https://github.com/team-mirai/marumie) · [MemWhale](https://github.com/wuisabel-gif/MemWhale) · [Apache Beam](https://github.com/apache/beam) · [Exrex](https://github.com/asciimoo/exrex)
 - **[Kaggle: Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)** · **Silver**, 175th (team moruku36).
 - **Coordinated vulnerability disclosure** · One OSS report resolved on HackerOne; maintainers merged the fix.
 
