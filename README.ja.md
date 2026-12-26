@@ -16,7 +16,13 @@
 
 ## OSS貢献・脆弱性報告（VDP）・Kaggle
 
-- [チームみらい / marumie #2225](https://github.com/team-mirai/marumie/pull/2225) · [MemWhale #942](https://github.com/wuisabel-gif/MemWhale/pull/942) · [MemWhale #901](https://github.com/wuisabel-gif/MemWhale/pull/901) · [Apache Beam #41691](https://github.com/apache/beam/pull/41691) · [Exrex #82](https://github.com/asciimoo/exrex/pull/82)
+| プロジェクト | 概要 | 貢献実績 |
+| --- | --- | --- |
+| [みらいまる見え政治資金](https://github.com/team-mirai/marumie) | チームみらいの政治資金の収支を可視化するWebアプリ。 | [マージ済みPR](https://github.com/team-mirai/marumie/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
+| [MemWhale](https://github.com/wuisabel-gif/MemWhale) | 開発者とAIエージェントがエラーと解決策を手元に記録し、検索できるツール。 | [マージ済みPR](https://github.com/wuisabel-gif/MemWhale/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
+| [Apache Beam](https://github.com/apache/beam) | バッチ処理とストリーム処理を同じ書き方で定義できるデータ処理基盤。 | [マージ済みPR](https://github.com/apache/beam/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
+| [Exrex](https://github.com/asciimoo/exrex) | 正規表現に一致する文字列を生成するPythonライブラリとCLI。 | [マージ済みPR](https://github.com/asciimoo/exrex/pulls?q=is%3Apr+is%3Amerged+author%3Amoruku36) |
+
 - **[Kaggle：Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)**：**銀メダル・175位**（チーム moruku36）。
 - **脆弱性報告（VDP）**：HackerOne経由でOSSの脆弱性1件を報告し、メンテナーの修正がマージ済み。
 
