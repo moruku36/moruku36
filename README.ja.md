@@ -16,7 +16,7 @@
 
 ## OSS貢献・脆弱性報告（VDP）・Kaggle
 
-- **OSS** · [チームみらい / marumie](https://github.com/team-mirai/marumie) · [MemWhale](https://github.com/wuisabel-gif/MemWhale) · [Apache Beam](https://github.com/apache/beam) · [Exrex](https://github.com/asciimoo/exrex)
+- **OSS** · [チームみらい / marumie](https://github.com/team-mirai/marumie) · [MemWhale](https://github.com/wuisabel-gif/MemWhale) · [Apache Beam](https://github.com/apache/beam) · [Exrex](https://github.com/asciimoo/exrex) · [GoEasyERP](https://github.com/hansjlachmann/goeasyerp)
 - **[Kaggle：Gemma 4 Developer Agent](https://www.kaggle.com/certification/competitions/morikentaro36/gemma-4-developer-agent)**：**銀メダル・175位**（チーム moruku36）。
 - **脆弱性報告（VDP）**：HackerOne経由でOSSの脆弱性1件を報告し、メンテナーの修正がマージ済み。
 
